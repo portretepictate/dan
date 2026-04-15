@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Comandă rapidă | Portrete Pictate</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <img
+          class="brand__logo"
+          src="https://www.google.com/s2/favicons?domain=portretepictate.ro&sz=128"
+          alt="Logo Portrete Pictate"
+        />
+        <div>
+          <p class="brand__name">Portrete Pictate</p>
+          <p class="brand__tagline">portrete pictate după poză pe pânză de bumbac</p>
+        </div>
+      </div>
+      <a class="btn btn--ghost" href="https://portretepictate.ro/" target="_blank" rel="noreferrer">Site original</a>
+    </header>
+
+    <main class="layout">
+      <section class="hero card">
+        <h1>Plasează comanda în câteva minute</h1>
+        <p>
+          Suntem o echipă de artiști plastici profesioniști cu peste 15 ani de experiență și peste 3000 de portrete
+          realizate. Completezi pașii de mai jos, iar noi revenim rapid pentru confirmare.
+        </p>
+        <ul>
+          <li>Livrare în România (transport gratuit pentru ambalare Premium)</li>
+          <li>Opțiune card cadou când nu ești sigur(ă) de dimensiune</li>
+          <li>Posibilitate de filmare „work in progress” pentru tablou</li>
+        </ul>
+      </section>
+
+      <section class="order card">
+        <h2>Formular comandă portret</h2>
+        <form id="orderForm" class="form-grid">
+          <label>
+            Nume complet
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            Telefon
+            <input type="tel" name="phone" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            Oraș
+            <input type="text" name="city" required />
+          </label>
+          <label>
+            Număr personaje
+            <select name="characters" required>
+              <option value="">Alege</option>
+              <option>1 personaj</option>
+              <option>2 personaje</option>
+              <option>3 personaje</option>
+              <option>4+ personaje</option>
+            </select>
+          </label>
+          <label>
+            Stil fundal
+            <select name="background" required>
+              <option value="">Alege</option>
+              <option>Clasic</option>
+              <option>Abstract</option>
+              <option>Minimal</option>
+            </select>
+          </label>
+          <label>
+            Metoda de ambalare
+            <select name="packaging" required>
+              <option value="">Alege</option>
+              <option>Standard</option>
+              <option>Premium 50</option>
+              <option>Premium 100</option>
+              <option>Premium 150</option>
+            </select>
+          </label>
+          <label>
+            Metoda de plată
+            <select name="payment" required>
+              <option value="">Alege</option>
+              <option>Transfer bancar</option>
+              <option>Ramburs</option>
+              <option>Card online</option>
+            </select>
+          </label>
+          <label class="full">
+            Data dorită pentru livrare
+            <input type="date" name="deliveryDate" />
+          </label>
+          <label class="full">
+            Mesaj pe tablou (opțional)
+            <textarea name="message" rows="3" placeholder="Ex: La mulți ani, mama!"></textarea>
+          </label>
+          <label class="full">
+            Link poză (Google Drive/WeTransfer/etc.)
+            <input type="url" name="photoLink" placeholder="https://..." required />
+          </label>
+          <button class="btn btn--primary full" type="submit">Trimite comanda</button>
+        </form>
+      </section>
+
+      <section class="card" id="summary" aria-live="polite" hidden>
+        <h3>Comanda ta a fost înregistrată 🎨</h3>
+        <p>Rezumatul a fost generat local. Îl poți trimite pe email la <strong>portretepictate@gmail.com</strong>.</p>
+        <pre id="summaryText"></pre>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>
+        Contact rapid: <a href="mailto:portretepictate@gmail.com">portretepictate@gmail.com</a>
+      </p>
+      <p>© Portrete Pictate – pagină de comandă rapidă (demo).</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
